@@ -82,7 +82,7 @@ if the purpose of the match is not to take any adverse financial, personnel, dis
 
 (9) to either House of Congress, or, to the extent of matter within its jurisdiction, any committee or subcommittee thereof, any joint committee of Congress or subcommittee of any such joint committee;
 
-(10) to the Comptroller General, or any of his authorized representatives, in the course of the performance of the duties of the General Accounting Office;
+(10) to the Comptroller General, or any of his authorized representatives, in the course of the performance of the duties of the Government Accountability Office;
 
 (11) pursuant to the order of a court of competent jurisdiction; or
 
