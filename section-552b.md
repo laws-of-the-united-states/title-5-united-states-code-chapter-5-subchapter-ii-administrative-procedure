@@ -64,7 +64,15 @@ except that subparagraph (B) shall not apply in any instance where the agency ha
 
 (i) The court may assess against any party reasonable attorney fees and other litigation costs reasonably incurred by any other party who substantially prevails in any action brought in accordance with the provisions of subsection (g) or (h) of this section, except that costs may be assessed against the plaintiff only where the court finds that the suit was initiated by the plaintiff primarily for frivolous or dilatory purposes. In the case of assessment of costs against an agency, the costs may be assessed by the court against the United States.
 
-(j) Each agency subject to the requirements of this section shall annually report to Congress regarding its compliance with such requirements, including a tabulation of the total number of agency meetings open to the public, the total number of meetings closed to the public, the reasons for closing such meetings, and a description of any litigation brought against the agency under this section, including any costs assessed against the agency in such litigation (whether or not paid by the agency).
+(j) Each agency subject to the requirements of this section shall annually report to the Congress regarding the following:
+
+(1) The changes in the policies and procedures of the agency under this section that have occurred during the preceding 1-year period.
+
+(2) A tabulation of the number of meetings held, the exemptions applied to close meetings, and the days of public notice provided to close meetings.
+
+(3) A brief description of litigation or formal complaints concerning the implementation of this section by the agency.
+
+(4) A brief explanation of any changes in law that have affected the responsibilities of the agency under this section.
 
 (k) Nothing herein expands or limits the present rights of any person under section 552 of this title, except that the exemptions set forth in subsection (c) of this section shall govern in the case of any request made pursuant to section 552 to copy or inspect the transcripts, recordings, or minutes described in subsection (f) of this section. The requirements of chapter 33 of title 44, United States Code, shall not apply to the transcripts, recordings, and minutes described in subsection (f) of this section.
 
