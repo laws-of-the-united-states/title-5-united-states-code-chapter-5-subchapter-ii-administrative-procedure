@@ -46,9 +46,11 @@
 
 if the purpose of the match is not to take any adverse financial, personnel, disciplinary, or other adverse action against Federal personnel;
 
-(vi) matches performed for foreign counterintelligence purposes or to produce background checks for security clearances of Federal personnel or Federal contractor personnel; or
+(vi) matches performed for foreign counterintelligence purposes or to produce background checks for security clearances of Federal personnel or Federal contractor personnel;
 
-(vii) matches performed incident to a levy described in section 6103(k)(8) of the Internal Revenue Code of 1986;
+(vii) matches performed incident to a levy described in section 6103(k)(8) of the Internal Revenue Code of 1986; or
+
+(viii) matches performed pursuant to section 202(x)(3) or 1611(e)(1) of the Social Security Act (42 U.S.C. 402(x)(3), 1382(e)(1));
 
 (9) the term “recipient agency” means any agency, or contractor thereof, receiving records contained in a system of records from a source agency for use in a matching program;
 
