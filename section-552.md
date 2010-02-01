@@ -184,7 +184,13 @@ The 20-day period under clause (i) shall commence on the date on which the reque
 
 (2) related solely to the internal personnel rules and practices of an agency;
 
-(3) specifically exempted from disclosure by statute (other than section 552b of this title), provided that such statute (A) requires that the matters be withheld from the public in such a manner as to leave no discretion on the issue, or (B) establishes particular criteria for withholding or refers to particular types of matters to be withheld;
+(3) specifically exempted from disclosure by statute (other than section 552b of this title), if that statute—
+
+(A)(i) requires that the matters be withheld from the public in such a manner as to leave no discretion on the issue; or
+
+(ii) establishes particular criteria for withholding or refers to particular types of matters to be withheld; and
+
+(B) if enacted after the date of enactment of the OPEN FOIA Act of 2009, specifically cites to this paragraph.
 
 (4) trade secrets and commercial or financial information obtained from a person and privileged or confidential;
 
