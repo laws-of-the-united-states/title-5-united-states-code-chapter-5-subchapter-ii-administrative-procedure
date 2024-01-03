@@ -10,9 +10,11 @@
 
 (1) a statement of the time, place, and nature of public rule making proceedings;
 
-(2) reference to the legal authority under which the rule is proposed; and
+(2) reference to the legal authority under which the rule is proposed;
 
-(3) either the terms or substance of the proposed rule or a description of the subjects and issues involved.
+(3) either the terms or substance of the proposed rule or a description of the subjects and issues involved; and
+
+(4) the Internet address of a summary of not more than 100 words in length of the proposed rule, in plain language, that shall be posted on the Internet website under section 206(d) of the E-Government Act of 2002 (44 U.S.C. 3501 note) (commonly known as regulations.gov).
 
 Except when notice or hearing is required by statute, this subsection does not apply—
 
